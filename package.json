@@ -4,7 +4,7 @@
   "homepage": "https://chris-house.firebaseapp.com/",
   "dependencies": {
     "@angular/animations": "22.3.2",
-    "@angular/cdk": "22.3.0",
+    "@angular/cdk": "22.3.2",
     "@angular/common": "22.3.2",
     "@angular/compiler": "22.3.2",
     "@angular/compiler-cli": "22.3.2",
@@ -12,7 +12,7 @@
     "@angular/fire": "5.4.2",
     "@angular/forms": "22.3.2",
     "@angular/http": "7.2.16",
-    "@angular/material": "22.3.0",
+    "@angular/material": "22.3.2",
     "@angular/platform-browser": "22.3.2",
     "@angular/platform-browser-dynamic": "22.3.2",
     "@angular/platform-server": "22.3.2",

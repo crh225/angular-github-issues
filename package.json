@@ -29,7 +29,7 @@
     "chart.js": "4.6.2",
     "core-js": "2.6.12",
     "firebase": "8.0.1",
-    "logrocket": "12.4.0",
+    "logrocket": "12.5.0",
     "ng2-charts": "11.0.0",
     "rxjs": "7.8.2",
     "tslib": "2.9.1",

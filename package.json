@@ -80,7 +80,7 @@
     "@types/node": "26.6.12",
     "codelyzer": "6.0.2",
     "firebase-tools": "15.39.0",
-    "jasmine-core": "7.0.2",
+    "jasmine-core": "7.1.0",
     "jasmine-spec-reporter": "7.0.0",
     "karma": "6.4.4",
     "karma-chrome-launcher": "3.2.0",
